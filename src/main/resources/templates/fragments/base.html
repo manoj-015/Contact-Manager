@@ -1,0 +1,13 @@
+<div th:fragment="header">
+    <h1>Header from fragment</h1>
+</div>
+
+<div th:fragment="footer">
+    <h1>Footer from fragement</h1>
+</div>
+
+<div th:fragment="test(content)">
+    TEST FRAGMENT
+    <div th:replace="${content}">
+    </div>
+</div>
